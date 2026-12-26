@@ -1,0 +1,13 @@
+# Python virtual environment
+.venv/
+
+# Secrets and environment variables
+.env
+
+# Google service account key files
+*key*.json
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
