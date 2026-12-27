@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: stg_thelook__orders
+    description: "One row per order, with cleaned column names."
+    columns:
+      - name: order_id
+        description: "Primary key of the order."
+        data_tests:
+          - unique
+          - not_null
