@@ -9,3 +9,25 @@ models:
         data_tests:
           - unique
           - not_null
+
+
+  - name: stg_thelook__order_items
+    description: "One row per item in an order."
+    columns:
+      - name: order_item_id
+        description: "Primary key of the order item."
+        data_tests:
+          - unique
+          - not_null
+      - name: order_id
+        description: "Order that the item belongs to."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_thelook__orders')
+                field: order_id
+      - name: customer_id  
+        data_tests:
+         - not_null
+      
